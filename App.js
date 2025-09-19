@@ -1,20 +1,44 @@
-import { StatusBar } from 'expo-status-bar';
-import { StyleSheet, Text, View } from 'react-native';
+// App.js
+import React from "react";
+import {
+  SafeAreaView,
+  ScrollView,
+  View,
+  Text,
+  StyleSheet,
+  Dimensions,
+} from "react-native";
+import Tabs from "./components/Tabs";
+import RecentCard from "./components/RecentCard";
+import Audiobooks from "./components/AudioBookCard";
 
-export default function App() {
+const screenWidth = Dimensions.get("window").width;
+const cardMargin = 10;
+
+const App = () => {
   return (
-    <View style={styles.container}>
-      <Text>Open up App.js to start working on your app!</Text>
-      <StatusBar style="auto" />
-    </View>
+    <SafeAreaView style={styles.safeArea}>
+      <ScrollView style={styles.container}>
+        <Tabs />
+        <Text style={styles.sectionTitle}>Recents</Text>
+        <RecentCard />
+        <Text style={styles.sectionTitle}>Audiobooks for you</Text>
+        <Audiobooks />
+      </ScrollView>
+    </SafeAreaView>
   );
-}
+};
 
 const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: '#fff',
-    alignItems: 'center',
-    justifyContent: 'center',
+  safeArea: { flex: 1, backgroundColor: "#000" },
+  container: { flex: 1 },
+  sectionTitle: {
+    color: "#fff",
+    fontSize: 18,
+    fontWeight: "bold",
+    paddingHorizontal: 10,
+    marginVertical: 10,
   },
 });
+
+export default App;
