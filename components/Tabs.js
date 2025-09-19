@@ -10,11 +10,11 @@ import {
 import PlaylistCard from "./PlaylistCard";
 
 const screenWidth = Dimensions.get("window").width;
-const cardMargin = 10; // spacing between cards
-const cardWidth = (screenWidth - cardMargin * 3) / 2; // 2 cards per row
+const cardMargin = 10;
+const cardWidth = (screenWidth - cardMargin * 3) / 2;
 
 const Tabs = () => {
-  const activeTab = "All"; // Always active
+  const activeTab = "All";
   const tabs = ["All", "Music", "Podcasts", "Audiobooks"];
 
   const playlists = [

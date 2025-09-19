@@ -21,7 +21,7 @@ const SongCard = ({ title, subtitle, image }) => {
 
 const styles = StyleSheet.create({
   card: {
-    aspectRatio: 1, // keeps it square
+    aspectRatio: 1,
     backgroundColor: "#444",
     borderRadius: 8,
     alignItems: "center",

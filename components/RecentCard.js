@@ -9,10 +9,9 @@ import {
 } from "react-native";
 
 const screenWidth = Dimensions.get("window").width;
-const cardMargin = 10; // space between cards
-const cardWidth = (screenWidth - cardMargin * 4) / 3; // 3 cards per row
+const cardMargin = 10;
+const cardWidth = (screenWidth - cardMargin * 4) / 3;
 
-// Move data array inside the component file
 const recents = [
   "Pop mix",
   "Hot Hits",

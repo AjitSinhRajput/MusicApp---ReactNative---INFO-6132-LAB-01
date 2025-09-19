@@ -8,11 +8,11 @@ import {
   Dimensions,
 } from "react-native";
 import audiobookIcon from "../assets/audiobook.png";
-import heartIcon from "../assets/heart.png"; // your heart icon
+import heartIcon from "../assets/heart.png";
 
 const screenWidth = Dimensions.get("window").width;
 const cardMargin = 10;
-const cardWidth = (screenWidth - cardMargin * 3) / 2; // 2 cards per row
+const cardWidth = (screenWidth - cardMargin * 3) / 2;
 
 const Audiobooks = () => {
   const audiobooks = [
@@ -83,7 +83,7 @@ const styles = StyleSheet.create({
     aspectRatio: 1,
     alignItems: "center",
     justifyContent: "center",
-    position: "relative", // required for absolute heart
+    position: "relative",
   },
   audioImage: { width: 100, height: 100 },
   heartIcon: {

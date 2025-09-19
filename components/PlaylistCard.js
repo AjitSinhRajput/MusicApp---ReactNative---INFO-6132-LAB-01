@@ -9,8 +9,8 @@ import {
 } from "react-native";
 
 const screenWidth = Dimensions.get("window").width;
-const cardMargin = 10; // spacing between cards
-const cardWidth = (screenWidth - cardMargin * 3) / 2; // 2 cards per row with spacing
+const cardMargin = 10;
+const cardWidth = (screenWidth - cardMargin * 3) / 2;
 
 const PlaylistCard = ({ title, onPress, width }) => {
   return (
