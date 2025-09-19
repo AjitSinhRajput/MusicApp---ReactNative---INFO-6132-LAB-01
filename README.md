@@ -47,9 +47,9 @@ my-music-app/
 
 ### Features
 
-* Horizontal scrollable tabs (All, Music, Podcasts, Audiobooks)
-* Responsive Recent Cards (3 per row, truncated text)
-* Responsive Audiobook Cards (2 per row, square inner card with heart icon)
+* Horizontal scrollable tabs
+* Responsive Recent Cards
+* Responsive Audiobook Cards
 * Playlist Cards with icons
 
 ### Contributing
